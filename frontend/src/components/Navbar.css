@@ -1,0 +1,139 @@
+/* src/components/Navbar.css */
+
+/* =====================
+   Navbar Container
+===================== */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: #1f2937; /* Dark neutral */
+  color: #f9fafb;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  font-family: 'Inter', sans-serif;
+  transition: background-color 0.3s ease;
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0.75rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* =====================
+   Logo / Brand
+===================== */
+.navbar-logo {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 1px;
+  transition: color 0.2s ease-in-out;
+}
+
+.navbar-logo:hover {
+  color: #3b82f6; /* subtle accent on hover */
+}
+
+/* =====================
+   Navigation Links
+===================== */
+.navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem; /* even spacing for minimal aesthetic */
+}
+
+.nav-link {
+  color: #d1d5db;
+  font-weight: 500;
+  text-decoration: none;
+  position: relative;
+  transition: color 0.2s ease-in-out;
+}
+
+.nav-link::after {
+  content: '';
+  display: block;
+  height: 2px;
+  width: 0%;
+  background: #3b82f6;
+  transition: width 0.3s ease-in-out;
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+}
+
+.nav-link:hover {
+  color: #ffffff;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* =====================
+   Call-to-Action / Buttons
+===================== */
+.nav-button {
+  padding: 0.45rem 1rem;
+  border-radius: 6px;
+  font-weight: 600;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  text-decoration: none;
+}
+
+.nav-button.primary {
+  background-color: #3b82f6;
+  color: #ffffff;
+}
+
+.nav-button.primary:hover {
+  background-color: #2563eb;
+}
+
+.nav-button.logout {
+  background-color: transparent;
+  border: 1px solid #4b5563;
+  color: #d1d5db;
+}
+
+.nav-button.logout:hover {
+  background-color: #374151;
+  border-color: #374151;
+}
+
+/* =====================
+   User Greeting
+===================== */
+.navbar-greeting {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  margin-right: 1rem;
+}
+
+/* =====================
+   Responsive Adjustments
+===================== */
+@media (max-width: 768px) {
+  .navbar-container {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+
+  .navbar-links {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  .nav-button {
+    width: 100%;
+    text-align: center;
+  }
+}

@@ -1,0 +1,135 @@
+/* ------------------------------------ */
+/* Container & General Form Styles */
+/* ------------------------------------ */
+.form-container {
+  max-width: 700px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background-color: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.form-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #111827;
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 1rem;
+  color: #1f2937;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+/* ------------------------------------ */
+/* Buttons */
+/* ------------------------------------ */
+.form-buttons-container {
+  display: flex;
+  justify-content: flex-end; /* Align buttons to the right */
+  gap: 1rem; /* Space between buttons */
+  margin-top: 1.5rem;
+}
+
+.form-button {
+  width: 100%;
+  padding: 0.9rem 1.5rem;
+  border: none;
+  border-radius: 6px;
+  background-color: #2563eb;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.form-button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Secondary Button (Save Draft) */
+.form-button.secondary {
+  width: auto;
+  padding: 0.8rem 1.4rem;
+  background-color: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+}
+
+.form-button.secondary:hover {
+  background-color: #e5e7eb;
+}
+
+/* ------------------------------------ */
+/* Rich Text Editor Styling (Quill/Tiptap) */
+/* ------------------------------------ */
+.form-group .rich-text-editor .ql-toolbar {
+  border-top-left-radius: 6px;
+  border-top-right-radius: 6px;
+  border-color: #d1d5db;
+  background-color: #f9fafb;
+}
+
+.form-group .rich-text-editor .ql-container {
+  border-bottom-left-radius: 6px;
+  border-bottom-right-radius: 6px;
+  border-color: #d1d5db;
+  min-height: 250px; /* Give more space */
+  font-size: 1rem; /* Match input font size */
+}
+
+.form-group .rich-text-editor.ql-focus .ql-toolbar,
+.form-group .rich-text-editor.ql-focus .ql-container {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.2);
+}
+
+/* ------------------------------------ */
+/* Miscellaneous / Text Styling */
+/* ------------------------------------ */
+.form-group .rich-text-editor .ql-editor p {
+  margin: 0;
+}
+
+.form-group .rich-text-editor .ql-editor h2,
+.form-group .rich-text-editor .ql-editor h3 {
+  margin-top: 1em;
+  margin-bottom: 0.5em;
+}
+
+.form-group .rich-text-editor .ql-editor ul,
+.form-group .rich-text-editor .ql-editor ol {
+  padding-left: 1.5rem;
+}

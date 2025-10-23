@@ -1,0 +1,4 @@
+http://localhost:5173/admin/dashboard
+admin@myblog.com
+pass:your-secure-password
+postSchema.index({ createdAt: 1 }, { expireAfterSeconds: 864000 });
